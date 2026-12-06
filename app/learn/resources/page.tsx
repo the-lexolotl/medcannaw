@@ -37,8 +37,8 @@ export default function ResourcesPage() {
               <>
                 <h2>Resources are on their way</h2>
                 <p>
-                  We&apos;re adding guides, videos and downloads from MCAW partners now. Check back
-                  during the week, 1–8 November, or sign up below for updates.
+                  We&apos;re adding guides, videos and downloads from MCAW partners. Check back soon,
+                  or sign up below for updates.
                 </p>
               </>
             }

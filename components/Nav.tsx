@@ -15,7 +15,6 @@ type NavEntry = NavLink | NavGroup
 
 const entries: NavEntry[] = [
   { href: '/about', label: 'About' },
-  { href: '/events', label: 'Programme' },
   {
     id: 'learn',
     label: 'Learn',
@@ -24,7 +23,6 @@ const entries: NavEntry[] = [
       { href: '/learn/stories', label: 'Patient Stories', description: 'Real experiences, in their own words' },
     ],
   },
-  { href: '/raffle', label: 'Raffle', highlight: true },
   { href: '/partners', label: 'Partners' },
   { href: '/get-involved', label: 'Get Involved' },
 ]
@@ -169,8 +167,8 @@ export default function Nav() {
               </Link>
             ),
           )}
-          <Link href="/events" className="btn btn-primary site-nav__cta" onClick={closeAll}>
-            Explore the Programme
+          <Link href="/newsletter" className="btn btn-primary site-nav__cta" onClick={closeAll}>
+            Get Updates
           </Link>
         </nav>
 

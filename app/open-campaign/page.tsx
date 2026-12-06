@@ -5,7 +5,7 @@ import CircleField from '@/components/CircleField'
 export const metadata: Metadata = {
   title: 'An Open Campaign for Everyone | MCAW',
   description:
-    'Medical Cannabis Awareness Week is an open campaign for everyone. There’s a place for anyone who wants to get involved and add something positive to the conversation. Together for Patients.',
+    'Medical Cannabis Awareness Week is an open campaign for everyone. There’s a place for anyone who wants to get involved and add something positive to the conversation.',
 }
 
 export default function OpenCampaignPage() {
@@ -205,17 +205,15 @@ export default function OpenCampaignPage() {
           </div>
         </section>
 
-        {/* Together for Patients */}
+        {/* An invitation */}
         <section
           className="statement-doc__section statement-doc__section--tint"
           aria-labelledby="together"
         >
           <div className="statement-doc__column">
-            <h2 id="together">Our theme for 2026</h2>
-            <p>That’s why this year’s theme is:</p>
-            <p className="statement-doc__theme">Together for Patients</p>
+            <h2 id="together">An invitation</h2>
             <p>
-              <strong>It’s an invitation.</strong>
+              <strong>MCAW is open to everyone.</strong>
             </p>
             <ul className="statement-doc__list">
               <li>To patient groups.</li>
@@ -251,7 +249,7 @@ export default function OpenCampaignPage() {
           <p className="display" style={{ marginBottom: 0 }}>
             One shared opportunity to come together for patients.
           </p>
-          <p className="statement-signoff">MCAW is for everyone. Together for Patients.</p>
+          <p className="statement-signoff">MCAW is for everyone.</p>
           <div
             style={{
               display: 'flex',
@@ -265,7 +263,7 @@ export default function OpenCampaignPage() {
               Get Involved
             </Link>
             <Link
-              href="/get-involved#partner"
+              href="/partners"
               className="btn btn-secondary"
               style={{ borderColor: '#fff', color: '#fff' }}
             >

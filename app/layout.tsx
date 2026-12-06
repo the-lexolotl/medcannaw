@@ -5,7 +5,7 @@ import Footer from '@/components/Footer'
 
 export const metadata = {
   title: 'Medical Cannabis Awareness Week | MCAW',
-  description: 'Together for Patients. A UK-wide awareness, education and community campaign for prescribed cannabis-based medicines.',
+  description: 'A UK-wide awareness, education and community campaign for prescribed cannabis-based medicines.',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

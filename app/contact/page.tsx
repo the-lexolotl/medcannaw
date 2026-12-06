@@ -200,7 +200,7 @@ export default function Contact() {
                     <input type="hidden" name="_subject" value="Story submission — MCAW website" />
 
                     <div className="form-info-box">
-                      <p>We welcome stories from patients, carers, clinicians and advocates. Every submission is reviewed by our team before it&apos;s shared as part of the programme.</p>
+                      <p>We welcome stories from patients, carers, clinicians and advocates. Every submission is reviewed by our team before it&apos;s shared as part of the campaign.</p>
                       <p style={{ marginTop: '0.5rem' }}>
                         <Link href="/learn/stories" style={{ fontWeight: 700 }}>Read stories already shared →</Link>
                       </p>

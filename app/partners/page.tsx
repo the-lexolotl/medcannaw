@@ -3,7 +3,13 @@ import Link from 'next/link'
 import PartnerCard from '@/components/PartnerCard'
 import NewsletterSignup from '@/components/NewsletterSignup'
 
-export const metadata: Metadata = { title: 'Partners | MCAW' }
+export const metadata: Metadata = {
+  title: 'Partner With MCAW | MCAW',
+  description:
+    'Medical Cannabis Awareness Week returns next year. Organisations, clinics, pharmacies, advocacy groups and businesses can get in touch to become a partner.',
+}
+
+const PARTNER_ENQUIRY_HREF = '/contact?enquiry=Partnership'
 
 type Partner = {
   name: string
@@ -13,7 +19,46 @@ type Partner = {
   logo?: string
 }
 
-// Add new partners here as they're confirmed — each entry becomes a card automatically.
+const ways = [
+  {
+    title: 'Host a session',
+    description: 'Run a webinar, panel, workshop, Q&A or in-person meet-up as part of the programme.',
+  },
+  {
+    title: 'Share your expertise',
+    description: 'Put forward speakers, clinicians, researchers or patient voices for MCAW events.',
+  },
+  {
+    title: 'Contribute resources',
+    description: 'Add guides, videos and tools to the MCAW library for patients, families and professionals.',
+  },
+  {
+    title: 'Support the campaign',
+    description: 'Donate prizes, help fund the campaign or offer practical support behind the scenes.',
+  },
+  {
+    title: 'Spread the word',
+    description: 'Share MCAW with your community, patients, customers and followers during the week.',
+  },
+]
+
+const steps = [
+  {
+    title: 'Get in touch',
+    description: 'Send us a partnership enquiry with a little about your organisation and how you’d like to take part.',
+  },
+  {
+    title: 'Talk it through',
+    description: 'We’ll get back to you within 3 working days to talk about ideas, timings and what works for you.',
+  },
+  {
+    title: 'Join the campaign',
+    description: 'Once confirmed, you’ll be listed on this page and get access to the partner toolkit with logos, templates and brand guidelines.',
+  },
+]
+
+// Organisations that partnered on MCAW 2026, shown in the thank-you section.
+// Each entry becomes a card automatically. For next year, update this list as partners are confirmed.
 // Drop a logo into public/images/partners/ and point `logo` at it; until then the
 // card falls back to a lettermark so nothing looks broken.
 const partners: Partner[] = [
@@ -45,7 +90,7 @@ const partners: Partner[] = [
     name: "Ricky's Vaps",
     role: 'Partner',
     description:
-      'A UK retailer supporting the MCAW programme and the wider medical cannabis community.',
+      'A UK retailer supporting MCAW and the wider medical cannabis community.',
     href: 'https://rickysvaps.co.uk',
     logo: '/images/partners/rickys-vaps.png',
   },
@@ -88,35 +133,87 @@ export default function PartnersPage() {
     <>
       <section className="page-hero">
         <div className="container">
-          <div className="section-label">Speakers &amp; Partners</div>
-          <h1>Our Partners</h1>
-          <p className="hero-sub" style={{ marginBottom: 0 }}>
-            MCAW is brought together by organisations across the UK medical cannabis
-            community — patients, industry, advocacy and healthcare working side by side.
+          <div className="section-label">Partners</div>
+          <h1>Partner With MCAW</h1>
+          <p className="hero-sub">
+            Medical Cannabis Awareness Week returns next year, and we&apos;re looking for organisations
+            to help shape it. Patient groups, clinics, pharmacies, researchers, charities and
+            businesses are all welcome.
           </p>
+          <Link href={PARTNER_ENQUIRY_HREF} className="btn btn-primary">
+            Become a Partner
+          </Link>
         </div>
       </section>
 
       <div className="seam" />
 
-      <section className="section">
+      <section className="section" aria-labelledby="ways-heading">
         <div className="container">
-          <div className="partner-grid">
+          <h2 id="ways-heading">Ways to Take Part</h2>
+          <p style={{ maxWidth: '60ch' }}>
+            MCAW is an open campaign. There&apos;s no single way to be a partner, so tell us what
+            you&apos;d like to offer and we&apos;ll work out the best fit together.
+          </p>
+          <div className="voices-grid">
+            {ways.map((way) => (
+              <div key={way.title} className="voice-card">
+                <h4>{way.title}</h4>
+                <p>{way.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section--lime-mist" aria-labelledby="how-heading">
+        <div className="container">
+          <h2 id="how-heading">How It Works</h2>
+          <ol className="activity-list">
+            {steps.map((step, i) => (
+              <li key={step.title} className="activity-item">
+                <div className="activity-number" aria-hidden="true">
+                  {String(i + 1).padStart(2, '0')}
+                </div>
+                <div className="activity-body">
+                  <h3>{step.title}</h3>
+                  <p>{step.description}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      <section className="section section--black" aria-labelledby="enquire-heading">
+        <div className="container learn-cta-row">
+          <div>
+            <h2 id="enquire-heading">Ready to Talk?</h2>
+            <p style={{ color: '#d8d8d8' }}>
+              Send us a partnership enquiry and the team will be in touch. Already a partner?{' '}
+              <Link href="/partner-toolkit" style={{ color: 'var(--mcaw-lime)' }}>
+                Open the partner toolkit
+              </Link>
+              .
+            </p>
+          </div>
+          <Link href={PARTNER_ENQUIRY_HREF} className="btn btn-primary">
+            Make an Enquiry
+          </Link>
+        </div>
+      </section>
+
+      <section className="section section--cool-grey" aria-labelledby="thanks-heading">
+        <div className="container">
+          <h2 id="thanks-heading">Thank You to Our 2026 Partners</h2>
+          <p style={{ maxWidth: '60ch' }}>
+            MCAW 2026 was brought together by these organisations from across the UK medical
+            cannabis community.
+          </p>
+          <div className="partner-grid" style={{ marginTop: '2rem' }}>
             {partners.map((partner) => (
               <PartnerCard key={partner.name} {...partner} />
             ))}
-
-            <div className="partner-card partner-card--soon">
-              <div className="partner-card__logo-slot">
-                <span className="partner-card__mark partner-card__mark--soon" aria-hidden="true">+</span>
-              </div>
-              <div className="partner-card__top">
-                <h3 className="partner-card__name">More Partners Coming Soon</h3>
-              </div>
-              <p className="partner-card__desc">
-                We&apos;re confirming more organisations and businesses to join MCAW — check back soon.
-              </p>
-            </div>
           </div>
 
           <p style={{ margin: '2.5rem auto 0', maxWidth: '60ch', textAlign: 'center', fontSize: '0.85rem', lineHeight: 1.5 }}>
@@ -127,21 +224,13 @@ export default function PartnersPage() {
         </div>
       </section>
 
-      <section className="section section--cool-grey">
-        <div className="container" style={{ textAlign: 'center' }}>
-          <h2>Want to get involved?</h2>
-          <p style={{ margin: '0 auto 1.5rem', maxWidth: '52ch' }}>
-            We&apos;re always looking to bring more organisations and businesses into MCAW.
-          </p>
-          <Link href="/get-involved#partner" className="btn btn-primary">
-            Become a partner
-          </Link>
-        </div>
-      </section>
-
       <section className="section">
         <div className="container">
-          <NewsletterSignup variant="card" />
+          <NewsletterSignup
+            variant="card"
+            heading="Hear when MCAW returns"
+            intro="Sign up for programme announcements, patient stories and campaign news, straight to your inbox."
+          />
         </div>
       </section>
     </>

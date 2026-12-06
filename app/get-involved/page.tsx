@@ -16,9 +16,9 @@ const DONATION_HREF = 'https://www.zeffy.com/en-GB/donation-form/support-medical
 const ways: Way[] = [
   {
     id: 'attend',
-    title: 'Attend',
-    description: 'Join the programme of panels, workshops and patient stories throughout the week — free, online, open to everyone.',
-    cta: { label: 'See the programme', href: '/events' },
+    title: 'Stay in the loop',
+    description: 'MCAW 2026 has finished, and the campaign will be back next year. Sign up to the newsletter to hear first when the next programme of panels, workshops and patient stories is announced.',
+    cta: { label: 'Get updates', href: '/newsletter' },
   },
   {
     id: 'share',
@@ -30,8 +30,8 @@ const ways: Way[] = [
   {
     id: 'partner',
     title: 'Become a partner',
-    description: 'Clinics, pharmacies, advocacy organisations and industry can host sessions, contribute expertise or support the programme.',
-    cta: { label: 'Partner with MCAW', href: '/contact?enquiry=Partnership' },
+    description: 'Clinics, pharmacies, advocacy organisations and industry can host sessions at next year’s MCAW, contribute expertise or support the campaign.',
+    cta: { label: 'Partner with MCAW', href: '/partners' },
   },
   {
     id: 'volunteer',

@@ -21,7 +21,7 @@ export default function AboutPage() {
       <section className="page-hero">
         <div className="container">
           <div className="section-label">About</div>
-          <h1>Together for Patients</h1>
+          <h1>About MCAW</h1>
           <p className="hero-sub" style={{ marginBottom: 0 }}>
             A UK-wide campaign dedicated to raising awareness, sharing knowledge and bringing
             people together around medical cannabis and the experiences of the patients who
@@ -190,9 +190,9 @@ export default function AboutPage() {
           <p className="display" style={{ marginBottom: 0 }}>
             One week. Many voices. One community.
           </p>
-          <p>Medical Cannabis Awareness Week — Together for Patients.</p>
+          <p>Medical Cannabis Awareness Week. Back next year.</p>
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', justifyContent: 'center', marginTop: '2rem' }}>
-            <Link href="/events" className="btn btn-primary">Explore the Programme</Link>
+            <Link href="/newsletter" className="btn btn-primary">Get Updates</Link>
             <Link href="/get-involved" className="btn btn-secondary" style={{ borderColor: '#fff', color: '#fff' }}>
               Get Involved
             </Link>

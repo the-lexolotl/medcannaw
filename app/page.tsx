@@ -10,16 +10,19 @@ export default function HomePage() {
         <CircleField variant="both" tone="on-dark" />
         <div className="container">
           <span className="eyebrow">Medical Cannabis Awareness Week</span>
-          <h1 className="display">Together for Patients.</h1>
+          <h1 className="display">Back Next Year.</h1>
           <p style={{ maxWidth: '55ch', fontSize: '1.15rem', color: '#e6e6e6' }}>
             A UK-wide awareness, education and community campaign bringing patients,
             healthcare professionals, organisations and industry together to improve
             understanding of prescribed cannabis-based medicines.
           </p>
+          <p style={{ maxWidth: '55ch', fontSize: '1.15rem', color: '#fff', fontWeight: 700 }}>
+            MCAW 2026 has finished. Thank you to everyone who took part. We&apos;ll be back next year.
+          </p>
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
-            <Link href="/events" className="btn btn-primary">Explore the Programme</Link>
-            <Link href="/get-involved" className="btn btn-secondary" style={{ borderColor: '#fff', color: '#fff' }}>
-              Get Involved
+            <Link href="/newsletter" className="btn btn-primary">Get Updates</Link>
+            <Link href="/learn/resources" className="btn btn-secondary" style={{ borderColor: '#fff', color: '#fff' }}>
+              Catch Up on Resources
             </Link>
           </div>
         </div>
@@ -40,8 +43,8 @@ export default function HomePage() {
                 cannabis-based medicines across the UK.
               </p>
               <p style={{ color: 'var(--mid-grey)' }}>
-                It's a campaign, not just a website: panels, patient stories, workshops
-                and Q&amp;As running throughout the week, with space for every part of the
+                It's a campaign, not just a website: each year brings a week of panels,
+                patient stories, workshops and Q&amp;As, with space for every part of the
                 community to take part.
               </p>
               <Link href="/about" className="btn btn-secondary" style={{ marginTop: '0.5rem' }}>
@@ -74,15 +77,19 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Programme preview */}
+      {/* Thank you / catch up */}
       <section className="section section--lime-mist section--decorative">
         <CircleField variant="corner-tr" tone="on-light" />
         <div className="container">
-          <h2>The Programme</h2>
-          <p>Panels, patient stories, workshops and Q&amp;As running throughout the week.</p>
-          <Link href="/events" className="btn btn-primary" style={{ marginTop: '1rem' }}>
-            See the full programme
-          </Link>
+          <h2>Thank You for MCAW 2026</h2>
+          <p style={{ maxWidth: '60ch' }}>
+            Thank you to every patient, host, speaker, partner and supporter who made 1–8 November
+            2026 happen. The resources and patient stories shared during the week are still here.
+          </p>
+          <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1rem' }}>
+            <Link href="/learn/resources" className="btn btn-primary">Browse resources</Link>
+            <Link href="/learn/stories" className="btn btn-secondary">Read patient stories</Link>
+          </div>
         </div>
       </section>
 
@@ -117,9 +124,9 @@ export default function HomePage() {
           <h2>Get Involved</h2>
           <p>Whatever your connection to MCAW, there's a way to take part.</p>
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '1.5rem' }}>
-            <Link href="/events" className="btn btn-primary">Attend an event</Link>
+            <Link href="/newsletter" className="btn btn-primary">Get updates</Link>
             <Link href="/get-involved#share" className="btn btn-secondary">Share your story</Link>
-            <Link href="/get-involved#partner" className="btn btn-secondary">Become a partner</Link>
+            <Link href="/partners" className="btn btn-secondary">Become a partner</Link>
           </div>
         </div>
       </section>
